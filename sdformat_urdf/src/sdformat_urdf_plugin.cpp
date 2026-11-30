@@ -15,7 +15,7 @@
 #include <rcutils/logging_macros.h>
 #include <tinyxml2.h>
 #include <urdf_world/types.h>
-#include <urdf_parser_plugin/parser.h>
+#include <urdf_parser_plugin/parser.hpp>
 
 #include <limits>
 #include <string>
