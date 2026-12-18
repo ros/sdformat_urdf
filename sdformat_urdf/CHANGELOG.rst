@@ -2,6 +2,11 @@
 Changelog for package sdformat_urdf
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+3.0.1 (2026-12-18)
+------------------
+* Use urdf_parser_plugin/parser.hpp instead of the removed parser.h (`#49 <https://github.com/ros/sdformat_urdf/issues/49>`_)
+* Contributors: Christoph Fröhlich
+
 3.0.0 (2026-07-20)
 ------------------
 * Include urdf_world types in sdformat_urdf plugin (`#45 <https://github.com/ros/sdformat_urdf/issues/45>`_)
