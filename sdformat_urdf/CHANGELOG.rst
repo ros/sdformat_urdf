@@ -2,6 +2,11 @@
 Changelog for package sdformat_urdf
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.0.3 (2026-12-18)
+------------------
+* Relax the version of urdfdom_headers (`#39 <https://github.com/ros/sdformat_urdf/issues/39>`_) (`#42 <https://github.com/ros/sdformat_urdf/issues/42>`_)
+* Contributors: Guilhem Saurel
+
 1.0.2 (2024-04-23)
 ------------------
 * Explain how Gazebo and RViz can resolve mesh URIs (`#26 <https://github.com/ros/sdformat_urdf/issues/26>`_) (`#29 <https://github.com/ros/sdformat_urdf/issues/29>`_)
