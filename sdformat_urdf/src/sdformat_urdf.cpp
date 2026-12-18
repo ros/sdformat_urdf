@@ -13,8 +13,7 @@
 // limitations under the License.
 
 #include <rcutils/logging_macros.h>
-#include <urdf_world/types.h>
-#include <urdf_model/model.h>
+#include <urdf_model/model.hpp>
 
 #include <algorithm>
 #include <memory>

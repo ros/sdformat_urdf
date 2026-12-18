@@ -14,7 +14,7 @@
 
 #include <rcutils/logging_macros.h>
 #include <tinyxml2.h>
-#include <urdf_world/types.h>
+#include <urdf_model/types.hpp>
 
 #include <limits>
 #include <string>

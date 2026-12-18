@@ -15,8 +15,7 @@
 #ifndef SDFORMAT_URDF__SDFORMAT_URDF_HPP_
 #define SDFORMAT_URDF__SDFORMAT_URDF_HPP_
 
-#include <urdf_world/types.h>
-#include <urdf_model/types.h>
+#include <urdf_model/types.hpp>
 
 #include <string>
 
