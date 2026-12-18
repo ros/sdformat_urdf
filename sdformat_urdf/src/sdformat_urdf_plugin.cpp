@@ -14,10 +14,11 @@
 
 #include <rcutils/logging_macros.h>
 #include <tinyxml2.h>
-#include <urdf_model/types.hpp>
 
 #include <limits>
 #include <string>
+
+#include <urdf_model/types.hpp>
 
 #include <urdf_parser_plugin/parser.hpp>
 
